@@ -3,7 +3,7 @@ import recmaMdxImportMedia from "recma-mdx-import-media";
 import rehypeMdxImportMedia from "rehype-mdx-import-media";
 import dedent from "dedent";
 
-import recmaMdxChangeImports, { type ChangeImportsOptions } from "../src";
+import recmaMdxChangeImports, { type ChangeImportsOptions } from "../src/index.js";
 
 const source = dedent`
   # Title

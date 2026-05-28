@@ -2,7 +2,7 @@ import dedent from "dedent";
 import { serialize } from "next-mdx-remote-client/serialize";
 import recmaMdxImportMedia from "recma-mdx-import-media";
 
-import recmaMdxChangeImports, { type ChangeImportsOptions } from "../src";
+import recmaMdxChangeImports, { type ChangeImportsOptions } from "../src/index.js";
 
 describe("serialize", () => {
   // ******************************************
